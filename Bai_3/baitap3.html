@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Câu 1: Tạo form Đăng ký tài khoản</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Đăng ký tài khoản </b>như bên dưới.</p>
+    <form>
+        <label for="">Họ tên: </label><br>
+        <input name="ho_ten" type="text" placeholder="Ví dụ: levana" autocomplete="on"><br>
+        <label for="">Email: </label><br>
+        <input name="ema_il" type="email" placeholder="Ví dụ: levana@gmail.com" autocomplete="on"><br>
+        <label for="">Mật khẩu: </label><br>
+        <input name="mk" type="password"><br>
+        <p></p>
+        <button>Đăng ký</button>
+    </form>
+
+    <h2>Câu 2: Tạo form Đăng ký chi tiết</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Đăng ký chi tiết </b>như bên dưới.</p>
+    <form>
+        <label for="">Họ tên: </label><br>
+        <input name="ho_ten" type="text" autocomplete="on"><br>
+        <label for="">Email: </label><br>
+        <input name="ema_il" type="email"><br>
+        <label for="">Mật khẩu: </label><br>
+        <input name="mk" type="password"><br>
+        <label for="">Xác định mật khẩu</label><br>
+        <input name="xdmk" type="password"><br>
+        <label for="">Giới tính: </label><br>
+        <input name="gt" type="radio" value="nam">
+        <label for="">Nam</label><br>
+        <input name="gt" type="radio" value="nữ">
+        <label for="">Nữ</label><br>
+        <input name="gt" type="radio" value="khác">
+        <label for="">Khác</label><br>
+        <label for="">Quốc gia:</label><br>
+        <select size="1">
+            <option selected>Việt Nam</option>
+            <option>Thái Lan</option>
+            <option>Nhật Bản</option>
+        </select>
+        <p></p>
+        <button>Đăng ký</button>
+    </form>
+
+    <h2>Câu 3: Tạo form Đánh giá sản phẩm</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Đánh giá sản phẩm</b> như bên dưới.</p>
+    <form>
+        <label for="ten">Tên sản phẩm:</label><br>
+        <input id="ten" name="ten_sp" type="text" autocomplete="off"><br>
+        <label for="">Đánh giá:</label><br>
+        <input  name="danh_gia" type="radio" value="5">
+        <label for="">5 sao</label><br>
+        <input  name="danh_gia" type="radio" value="4">
+        <label for="">4 sao</label><br>
+        <input  name="danh_gia" type="radio" value="3">
+        <label for="">3 sao</label><br>
+        <input  name="danh_gia" type="radio" value="2">
+        <label for="">2 sao</label><br>
+        <input  name="danh_gia" type="radio" value="1">
+        <label for="">1 sao</label><br>
+        <label for="bl">Bình luận:</label><br>
+        <textarea rows="4" cols="22"></textarea>
+        <p></p>
+        <button>Gửi đánh giá</button>
+    </form>
+
+    <h2>Câu 4: Tạo form Liên hệ</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Liên hệ</b> như bên dưới.</p>
+    <form>
+        <label for="">Họ và tên:</label><br>
+        <input name="ho_ten" type="text"><br>
+        <label for="">Email:</label><br>
+        <input name="ema_il" type="email"><br>
+        <label for="">Nội dung tin nhắn:</label><br>
+        <textarea cols="22" rows="4"></textarea>
+        <p></p>
+        <button>Gửi tin nhắn</button>
+    </form>
+
+    <h2>Câu 5: Tạo form Đặt phòng khách sạn</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Đặt phòng khách sạn</b> như bên dưới.</p>
+    <form>
+        <label for="">Họ và tên:</label><br>
+        <input name="ho_ten" type="text"><br>
+        <label for="">Email:</label><br>
+        <input name="ema_il" type="email"><br>
+        <label for="">Ngày nhận phòng:</label><br>
+        <input name="ngaynp" type="date"><br>
+        <label for="">Ngày trả phòng:</label><br>
+        <input name="ngaytp" type="date"><br>
+        <label for="">Loại phòng:</label><br>
+        <select>
+            <option selected>Phòng thường</option>
+            <option>Phòng VIP</option>
+            <option>Phòng gia đình</option>
+        </select><br>
+        <label for="">Yêu cầu đặc biệt:</label><br>
+        <textarea cols="25" rows="4"></textarea><br>
+        <p></p>
+        <button>Đặt phòng</button>
+    </form>
+
+    <h2>Câu 6: Tạo form Tìm kiếm</h2>
+    <p><b>Yêu cầu: </b>Tạo form <b>Tìm kiếm</b> như bên dưới.</p>
+    <form>
+        <input name="tk" type="text" placeholder="Nhập từ khóa...">
+        <button>Tìm kiếm</button>
+    </form>
+</body>
+</html>
